@@ -1,4 +1,4 @@
-# Project
+# PHP-CRUD (Practice)
 
 A simple PHP CRUD application.
 
